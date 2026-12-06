@@ -26,29 +26,26 @@
 3. 1と2を繰り返し、4ポモドーロ（2時間）ごとに15〜30分間の休憩を取る
 
 ## 技術構成
-- @eslint/js@9.39.5
-- @tailwindcss/vite@4.3.3
+- @eslint-react/eslint-plugin@5.30.8
+- @eslint/js@10.0.1
+- @tailwindcss/vite@4.3.5
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
-- @typescript-eslint/eslint-plugin@8.72.1
-- @typescript-eslint/parser@8.72.1
-- @vitejs/plugin-react@5.2.0
+- @types/react@19.3.3
+- @vitejs/plugin-react@6.3.1
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react-refresh@0.5.7
-- eslint-plugin-react@7.37.5
-- eslint@9.39.5
-- globals@17.13.0
+- eslint-plugin-react-refresh@0.5.8
+- eslint@10.16.0
+- globals@17.15.0
 - react-dom@19.3.1
 - react@19.3.1
-- recharts@3.10.1
-- tailwindcss@4.3.3
-- typescript-eslint@8.72.1
+- recharts@3.11.3
+- tailwindcss@4.3.5
+- typescript-eslint@8.74.0
 - typescript@6.0.3
-- vite@8.3.5
+- vite@8.4.1
 
 ### 脆弱性対応（overrides）
 - **zod** (`^4.6.6`): `eslint-plugin-react-hooks` の間接依存における High 脆弱性（[GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5)）を解消するために `package.json` の `overrides` でバージョンを固定適用しています。親パッケージが修正版に追従した際には `overrides` 設定の削除を検討してください。
-- **minimatch**: `GHSA-g3hv-75wg-m249`（Moderate）について、ESLint 9 系との互換性（ESM default export 廃止による linter クラッシュ防止）のため、`overrides` は適用せず親パッケージ側の公式追従まで静観（現状維持）としています。
 
 ## サウンドソース
 - [Level Up #3 | universfield](https://pixabay.com/ja/users/universfield-28281460/)
