@@ -26,23 +26,23 @@
 3. 1と2を繰り返し、4ポモドーロ（2時間）ごとに15〜30分間の休憩を取る
 
 ## 技術構成
-- @eslint-react/eslint-plugin@5.30.8
+- @eslint-react/eslint-plugin@5.30.10
 - @eslint/js@10.0.1
 - @tailwindcss/vite@4.3.5
 - @types/react-dom@19.3.0
-- @types/react@19.3.3
-- @vitejs/plugin-react@6.3.1
+- @types/react@19.3.4
+- @vitejs/plugin-react@6.4.0
 - eslint-plugin-react-hooks@7.1.1
 - eslint-plugin-react-refresh@0.5.8
-- eslint@10.16.0
-- globals@17.15.0
+- eslint@10.17.0
+- globals@17.15.1
 - react-dom@19.3.1
 - react@19.3.1
 - recharts@3.11.3
 - tailwindcss@4.3.5
-- typescript-eslint@8.74.0
+- typescript-eslint@8.77.0
 - typescript@6.0.3
-- vite@8.4.1
+- vite@8.4.6
 
 ### 脆弱性対応（overrides）
 - **zod** (`^4.6.6`): `eslint-plugin-react-hooks` の間接依存における High 脆弱性（[GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5)）を解消するために `package.json` の `overrides` でバージョンを固定適用しています。親パッケージが修正版に追従した際には `overrides` 設定の削除を検討してください。
